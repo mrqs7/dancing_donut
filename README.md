@@ -1,6 +1,6 @@
 # Dancing Donut
 
-A 3D ASCII donut that dances to music! This program captures audio from your microphone and makes the donut react to the beat.
+A 3D ASCII donut that dances to music! This program captures audio from your microphone and makes the donut react to the sound.
 
 ## Requirements
 
