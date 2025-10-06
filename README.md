@@ -30,7 +30,7 @@ gcc -o dancing_donut dancing_donut.c -lportaudio -lm
 ## Usage
 
 1. Run the program
-2. Play some music or make noise
+2. Play some music
 3. Watch the donut dance!
 4. Press Ctrl+C to exit
 
